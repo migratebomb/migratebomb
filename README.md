@@ -1,4 +1,4 @@
-# Hi there 👋 ![](https://komarev.com/ghpvc/?username=SegmentationFaultCD&color=red)
+# Hi there 👋 ![](https://komarev.com/ghpvc/?username=migratebomb&color=red)
 
 - 🔭 I’m currently working on something meaningful😋
 - 🌱 I’m currently learning modern C++
